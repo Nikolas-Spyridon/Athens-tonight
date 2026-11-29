@@ -1,63 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
-    {
-      "event_id": "15022",
-      "title": "Εx Silentio: Τριστάνος — Ημέρες Παλαιάς Μουσικής",
-      "url": "https://www.ticketservices.gr/event/gno-tristan/?lang=el",
-      "dates": [
-        "2026-11-28"
-      ],
-      "venues": [
-        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-08-29"
-    },
-    {
-      "event_id": "15421",
-      "title": "Ειρήνη Κοξαράκη",
-      "url": "https://www.ticketservices.gr/event/mmb-eirini-koxaraki/?lang=el",
-      "dates": [
-        "2026-11-28"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-21"
-    },
-    {
-      "event_id": "15226",
-      "title": "Μέχρι Κάθε Αύριο",
-      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
-      "dates": [
-        "2026-11-28",
-        "2026-12-05",
-        "2026-12-12",
-        "2026-12-19",
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ARROYO"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-19"
-    },
     {
       "event_id": "15023",
       "title": "Camino medieval: Το μακρύ οδοιπορικό της πίστης — Ημέρες Παλαιάς Μουσικής",
@@ -280,6 +223,28 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-02"
+    },
+    {
+      "event_id": "15226",
+      "title": "Μέχρι Κάθε Αύριο",
+      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
+      "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26",
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ARROYO"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-19"
     },
     {
       "event_id": "15559",
