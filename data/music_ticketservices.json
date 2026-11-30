@@ -1,41 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
-    {
-      "event_id": "15023",
-      "title": "Camino medieval: Το μακρύ οδοιπορικό της πίστης — Ημέρες Παλαιάς Μουσικής",
-      "url": "https://www.ticketservices.gr/event/gno-camino-medieval/?lang=el",
-      "dates": [
-        "2026-11-29"
-      ],
-      "venues": [
-        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-08-29"
-    },
-    {
-      "event_id": "15250",
-      "title": "«Ανάμεσα σε Χαλάσματα»",
-      "url": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
-      "dates": [
-        "2026-11-29",
-        "2026-12-20"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-22"
-    },
     {
       "event_id": "15372",
       "title": "Ρεσιτάλ Χριστόφορου Σταμπόγλη",
@@ -314,6 +279,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-02"
+    },
+    {
+      "event_id": "15613",
+      "title": "Zekiye Y&#252;rekli",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-zekiye-yurekli/?lang=el",
+      "dates": [
+        "2026-12-10"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-11-30"
     },
     {
       "event_id": "15434",
@@ -626,6 +608,23 @@
       "first_seen": "2026-11-19"
     },
     {
+      "event_id": "15250",
+      "title": "«Ανάμεσα σε Χαλάσματα»",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
+      "dates": [
+        "2026-12-20"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-22"
+    },
+    {
       "event_id": "15431",
       "title": "Cosmos | El Sistema Greece: HOLLY JOLLY 80s",
       "url": "https://www.ticketservices.gr/event/cosmos-el-sistema-greece-holly-jolly-80s/?lang=el",
@@ -675,6 +674,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-09-21"
+    },
+    {
+      "event_id": "15614",
+      "title": "SAMEBITO — A Tale of Gratitude",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-samebito-a-tale-of-gratitude/?lang=el",
+      "dates": [
+        "2026-12-23"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-11-30"
     },
     {
       "event_id": "15051",
