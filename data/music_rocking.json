@@ -1,60 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
-    {
-      "title": "Glitter Grotesque: Let's Swing in New Orleans",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27562",
-      "date": "2026-11-29",
-      "venue": "Το Τρένο Στο Ρουφ",
-      "price_info": "18 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Into Battle Festival: Flotsam And Jetsam, Mindless Sinner κ.α.",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27378",
-      "date": "2026-11-29",
-      "venue": "Κύτταρο",
-      "price_info": "Από 30 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Yellow Eyes, Ultha, Sun Worship",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27461",
-      "date": "2026-11-29",
-      "venue": "AN Club",
-      "price_info": "Από 28 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Praying Mantis",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27386",
-      "date": "2026-11-29",
-      "venue": "Ίλιον Plus",
-      "price_info": "Από 25 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Arab Strap",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27443",
-      "date": "2026-11-29",
-      "venue": "Gazarte",
-      "price_info": "28 e / 32 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Nile, Sickening Horror, Part Of TheTheory",
-      "url": "https://www.rocking.gr/agenda/2026/11/29/27550",
-      "date": "2026-11-29",
-      "venue": "Fuzz Club",
-      "price_info": "Από 30 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
     {
       "title": "Atrophy",
       "url": "https://www.rocking.gr/agenda/2026/11/30/27575",
@@ -315,6 +261,15 @@
       "price_info": "Από 12 e",
       "source": "rocking.gr",
       "first_seen": "2026-11-19"
+    },
+    {
+      "title": "Tribute to Dimebag: Domination Inc., Panic Alarm, Call Of The Void, Crawl, Ecstasy",
+      "url": "https://www.rocking.gr/agenda/2026/12/30/27620",
+      "date": "2026-12-30",
+      "venue": "AN Club",
+      "price_info": "10€",
+      "source": "rocking.gr",
+      "first_seen": "2026-11-30"
     },
     {
       "title": "Clan of Xymox",
@@ -596,6 +551,24 @@
       "first_seen": "2026-10-25"
     },
     {
+      "title": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
+      "url": "https://www.rocking.gr/agenda/2027/4/2/27621",
+      "date": "2027-04-02",
+      "venue": "Temple Athens",
+      "price_info": "20€/25€",
+      "source": "rocking.gr",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Storming The Gates Festival: Serpent Noir, Akrotheism, Imperium Infernalis, Aphorism",
+      "url": "https://www.rocking.gr/agenda/2027/4/3/27622",
+      "date": "2027-04-03",
+      "venue": "Temple Athens",
+      "price_info": "20€/25€",
+      "source": "rocking.gr",
+      "first_seen": "2026-11-30"
+    },
+    {
       "title": "Glitter Grotesque: Let's Swing in New Orleans",
       "url": "https://www.rocking.gr/agenda/2027/4/4/27562",
       "date": "2027-04-04",
@@ -693,6 +666,15 @@
       "price_info": "Από 29 e",
       "source": "rocking.gr",
       "first_seen": "2026-10-25"
+    },
+    {
+      "title": "Release Athens: Angine de Poitrine",
+      "url": "https://www.rocking.gr/agenda/2027/6/8/27619",
+      "date": "2027-06-08",
+      "venue": "ERGOSTASIO35",
+      "price_info": "60€, 65€",
+      "source": "rocking.gr",
+      "first_seen": "2026-11-30"
     },
     {
       "title": "Stratovarius, Fabio Lione's Dawn of Victory",
