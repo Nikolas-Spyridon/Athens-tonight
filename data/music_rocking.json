@@ -1,15 +1,6 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "events": [
-    {
-      "title": "Atrophy",
-      "url": "https://www.rocking.gr/agenda/2026/11/30/27575",
-      "date": "2026-11-30",
-      "venue": "AN Club",
-      "price_info": "Από 25 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-11-02"
-    },
     {
       "title": "Stand Up Με Τις Μπάντες: Hλίας Φουντούλης, Άγγελος Σπηλιόπουλος, Dismiss, Godsleep",
       "url": "https://www.rocking.gr/agenda/2026/12/2/27546",
@@ -425,6 +416,15 @@
       "first_seen": "2026-10-25"
     },
     {
+      "title": "Villagers Of Ioannina City",
+      "url": "https://www.rocking.gr/agenda/2027/2/20/27623",
+      "date": "2027-02-20",
+      "venue": "Floyd",
+      "price_info": "Από 20 e",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-02"
+    },
+    {
       "title": "Glitter Grotesque: Let's Swing in New Orleans",
       "url": "https://www.rocking.gr/agenda/2027/2/21/27562",
       "date": "2027-02-21",
@@ -441,6 +441,15 @@
       "price_info": "18 e",
       "source": "rocking.gr",
       "first_seen": "2026-10-25"
+    },
+    {
+      "title": "The Nosferatu, Reflection Black",
+      "url": "https://www.rocking.gr/agenda/2027/3/5/27624",
+      "date": "2027-03-05",
+      "venue": "Temple Athens",
+      "price_info": "από 17€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-02"
     },
     {
       "title": "Planet Of Zeus, Domination Inc.",
@@ -740,6 +749,15 @@
       "first_seen": "2026-11-16"
     },
     {
+      "title": "Ejekt Festival: Faith No More κ.α.",
+      "url": "https://www.rocking.gr/agenda/2027/7/3/27625",
+      "date": "2027-07-03",
+      "venue": "Teleκom Center Open Air - P5",
+      "price_info": "Από 65 e",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-02"
+    },
+    {
       "title": "Release Athens: Billy Idol κ.α.",
       "url": "https://www.rocking.gr/agenda/2027/7/6/27580",
       "date": "2027-07-06",
@@ -785,6 +803,15 @@
       "first_seen": "2026-10-25"
     },
     {
+      "title": "Sting",
+      "url": "https://www.rocking.gr/agenda/2027/7/22/27626",
+      "date": "2027-07-22",
+      "venue": "Στάδιο Ειρήνης και Φιλίας",
+      "price_info": "",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-02"
+    },
+    {
       "title": "Release Athens: Children Of Bodom, Killswitch Engage, Hypocrisy",
       "url": "https://www.rocking.gr/agenda/2027/7/24/27605",
       "date": "2027-07-24",
@@ -801,6 +828,15 @@
       "price_info": "",
       "source": "rocking.gr",
       "first_seen": "2026-11-25"
+    },
+    {
+      "title": "Dream Theater",
+      "url": "https://www.rocking.gr/agenda/2027/11/6/27627",
+      "date": "2027-11-06",
+      "venue": "ERGOSTASIO35",
+      "price_info": "Από 64 e",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-02"
     }
   ]
 }
