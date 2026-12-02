@@ -1,57 +1,6 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "events": [
-    {
-      "event_id": "15372",
-      "title": "Ρεσιτάλ Χριστόφορου Σταμπόγλη",
-      "url": "https://www.ticketservices.gr/event/recital-christophorou-stampogli/?lang=el",
-      "dates": [
-        "2026-11-30"
-      ],
-      "venues": [
-        "Φιλολογικός Σύλλογος «Παρνασσός»"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-15"
-    },
-    {
-      "event_id": "15298",
-      "title": "ΜΙΧΑΛΗΣ ΚΟΥΜΠΙΟΣ",
-      "url": "https://www.ticketservices.gr/event/mihalis-koumpios/?lang=el",
-      "dates": [
-        "2026-12-01"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-30"
-    },
-    {
-      "event_id": "15479",
-      "title": "ΣΩΤΗΡΗΣ ΛΕΤΣΙΟΣ &#8211; «ΟΜΠΖΕΡΒΑ» Live — Παρουσίαση Δίσκου",
-      "url": "https://www.ticketservices.gr/event/obzerva-live/?lang=el",
-      "dates": [
-        "2026-12-01"
-      ],
-      "venues": [
-        "ΙΛΙΟΝ PLUS"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-04"
-    },
     {
       "event_id": "15596",
       "title": "ΑΝΑSΑ για άτομα... με «εμπΗρία»",
