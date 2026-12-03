@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
-    {
-      "event_id": "15596",
-      "title": "ΑΝΑSΑ για άτομα... με «εμπΗρία»",
-      "url": "https://www.ticketservices.gr/event/gno-anasa/?lang=el",
-      "dates": [
-        "2026-12-02"
-      ],
-      "venues": [
-        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "event_id": "15535",
-      "title": "Συναυλία Μουσικής Δωματίου — Παντελής Σταματέλος - Βιολί, Γιάννης Μιχαηλίδης - Πιάνο",
-      "url": "https://www.ticketservices.gr/event/mmb-synavlia-mousikis-domatiou/?lang=el",
-      "dates": [
-        "2026-12-02"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-14"
-    },
-    {
-      "event_id": "15538",
-      "title": "«MIGRATION of MODES» — Tarek Yamani Trio featuring James Wylie",
-      "url": "https://www.ticketservices.gr/event/baumstrasse-migration-of-modes/?lang=el",
-      "dates": [
-        "2026-12-02"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-16"
-    },
     {
       "event_id": "15379",
       "title": "ΟΤΑΝ ΤΑ ΑΣΤΡΑ ΕΓΡΑΨΑΝ ΤΡΑΓΟΥΔΙΑ — από τον Αττίκ στον Κραουνάκη",
@@ -776,6 +725,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-27"
+    },
+    {
+      "event_id": "15618",
+      "title": "Healing Songs of the World — A Language of the Heart",
+      "url": "https://www.ticketservices.gr/event/plyfa-healing-songs-of-the-world-a-language-of-the-heart/?lang=el",
+      "dates": [
+        "2027-01-23"
+      ],
+      "venues": [
+        "ΠΛΥΦΑ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-03"
     },
     {
       "event_id": "15508",
