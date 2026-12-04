@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
-    {
-      "event_id": "15379",
-      "title": "ΟΤΑΝ ΤΑ ΑΣΤΡΑ ΕΓΡΑΨΑΝ ΤΡΑΓΟΥΔΙΑ — από τον Αττίκ στον Κραουνάκη",
-      "url": "https://www.ticketservices.gr/event/mmb-otan-ta-astra-egrapsan-tragoudia/?lang=el",
-      "dates": [
-        "2026-12-03"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-15"
-    },
     {
       "event_id": "15498",
       "title": "«Η ΜΟΥΣΙΚΗ ΤΗΣ ΚΡΗΤΗΣ ΣΤΗΝ ΑΘΗΝΑ» — με τον Δημήτρη Σγουρό",
@@ -472,6 +455,23 @@
       "first_seen": "2026-10-15"
     },
     {
+      "event_id": "15629",
+      "title": "Men in Exile",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-men-in-exile/?lang=el",
+      "dates": [
+        "2026-12-19"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
       "event_id": "15572",
       "title": "Γιώργος Πολυχρονιάδης & Λάκης Τζορντανέλλι — «Τα καλύτερά μας χρόνια»",
       "url": "https://www.ticketservices.gr/event/ta-kalytera-mas-xronia/?lang=el",
@@ -607,6 +607,40 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-08-29"
+    },
+    {
+      "event_id": "15630",
+      "title": "Σταύρος Σιόλας & Νίκος Ψημίτης",
+      "url": "https://www.ticketservices.gr/event/stavros-siolas-nikos-psimitis-gustav/?lang=el",
+      "dates": [
+        "2026-12-26"
+      ],
+      "venues": [
+        "Gustav Athens"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "event_id": "15631",
+      "title": "ΠΑΥΛΟΣ ΚΑΡΠΟΔΙΝΗΣ — Τραγούδια που μας ενώνουν",
+      "url": "https://www.ticketservices.gr/event/mmb-pavlos-karpodinis-tragoudia-pou-mas-enonoun/?lang=el",
+      "dates": [
+        "2026-12-27"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "event_id": "15437",
