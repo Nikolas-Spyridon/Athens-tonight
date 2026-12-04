@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
-    {
-      "title": "Panzerfaust, Nihilism, Inner Darkness",
-      "url": "https://www.rocking.gr/agenda/2026/12/3/27599",
-      "date": "2026-12-03",
-      "venue": "Temple Athens",
-      "price_info": "28 e / 35 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "title": "The Ocean, Psychonaut, The Devil's Trade",
-      "url": "https://www.rocking.gr/agenda/2026/12/3/27392",
-      "date": "2026-12-03",
-      "venue": "Gagarin 205",
-      "price_info": "Από 30 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-10-25"
-    },
-    {
-      "title": "Black Curse, Cursed Blood",
-      "url": "https://www.rocking.gr/agenda/2026/12/3/27598",
-      "date": "2026-12-03",
-      "venue": "AN Club",
-      "price_info": "Από 25 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "title": "Cabaret Voltaire, In Trance 95",
-      "url": "https://www.rocking.gr/agenda/2026/12/3/27610",
-      "date": "2026-12-03",
-      "venue": "FLOYD",
-      "price_info": "Από 33 e",
-      "source": "rocking.gr",
-      "first_seen": "2026-11-27"
-    },
     {
       "title": "Nine Below Zero, Bags Of Nails",
       "url": "https://www.rocking.gr/agenda/2026/12/4/27285",
@@ -45,6 +9,15 @@
       "price_info": "Από 25 e",
       "source": "rocking.gr",
       "first_seen": "2026-10-25"
+    },
+    {
+      "title": "Η Γιορτή για τον Παύλο Σιδηρόπουλο: Δαρίβας, Σπυρόπουλος, Frank Panx, Σαλβαδόρ, Γιοκαρίνης κ.α.",
+      "url": "https://www.rocking.gr/agenda/2026/12/4/27632",
+      "date": "2026-12-04",
+      "venue": "Κύτταρο",
+      "price_info": "13€ / 15€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "title": "Tyketto, Senses",
@@ -72,6 +45,24 @@
       "price_info": "Από 12 e",
       "source": "rocking.gr",
       "first_seen": "2026-11-19"
+    },
+    {
+      "title": "Η Γιορτή για τον Παύλο Σιδηρόπουλο: Δαρίβας, Σπυρόπουλος, Frank Panx, Σαλβαδόρ, Γιοκαρίνης κ.α.",
+      "url": "https://www.rocking.gr/agenda/2026/12/5/27632",
+      "date": "2026-12-05",
+      "venue": "Κύτταρο",
+      "price_info": "13€ / 15€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "title": "Kapten, 63 High",
+      "url": "https://www.rocking.gr/agenda/2026/12/5/27634",
+      "date": "2026-12-05",
+      "venue": "Ίλιον Plus",
+      "price_info": "12 € / 15 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "title": "SPK",
@@ -137,6 +128,15 @@
       "first_seen": "2026-11-19"
     },
     {
+      "title": "Jazz στο Μουσείο: Dimitris Tsakas, Alexandros Drakos Ktistakis, Mariza Kapsabeli – \"Three\"",
+      "url": "https://www.rocking.gr/agenda/2026/12/11/27640",
+      "date": "2026-12-11",
+      "venue": "Αμφιθέατρο Ιδρύματος Βασίλη & Ελίζας Γουλανδρή",
+      "price_info": "Από 16 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
       "title": "Memorials, Masturbation Goes Cloud",
       "url": "https://www.rocking.gr/agenda/2026/12/13/27471",
       "date": "2026-12-13",
@@ -155,6 +155,24 @@
       "first_seen": "2026-10-25"
     },
     {
+      "title": "Μπάμπης Παπαδόπουλος: Electric Solo",
+      "url": "https://www.rocking.gr/agenda/2026/12/17/27630",
+      "date": "2026-12-17",
+      "venue": "Ίδρυμα Β & Μ Θεοχαράκη",
+      "price_info": "10€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "title": "Ντόπιο Χάρντκορ Φεστ: Feral Kids, Killgrave, Conceive κ.α.",
+      "url": "https://www.rocking.gr/agenda/2026/12/17/27639",
+      "date": "2026-12-17",
+      "venue": "Bad Tooth",
+      "price_info": "8 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
       "title": "Old Man’s Child, Yoth Iria, Decipher",
       "url": "https://www.rocking.gr/agenda/2026/12/18/27396",
       "date": "2026-12-18",
@@ -171,6 +189,15 @@
       "price_info": "Από 14,30 e",
       "source": "rocking.gr",
       "first_seen": "2026-11-17"
+    },
+    {
+      "title": "Ντόπιο Χάρντκορ Φεστ: My Turn, The Vagabonds 77, Malignant κ.α.",
+      "url": "https://www.rocking.gr/agenda/2026/12/18/27638",
+      "date": "2026-12-18",
+      "venue": "AN Club",
+      "price_info": "10 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "title": "Bryan Adams",
@@ -216,6 +243,24 @@
       "price_info": "12 e",
       "source": "rocking.gr",
       "first_seen": "2026-11-19"
+    },
+    {
+      "title": "Το Χριστουγεννιάτικο Παζάρι Δίσκων Του AN CLUB",
+      "url": "https://www.rocking.gr/agenda/2026/12/20/27635",
+      "date": "2026-12-20",
+      "venue": "AN Club",
+      "price_info": "3 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "title": "The Overjoyed, Τσέρρυ Μπράντυ, Τέλος Χρόνου",
+      "url": "https://www.rocking.gr/agenda/2026/12/23/27628",
+      "date": "2026-12-23",
+      "venue": "Κύτταρο",
+      "price_info": "12€ / 15€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "title": "1000mods",
@@ -353,6 +398,15 @@
       "first_seen": "2026-11-27"
     },
     {
+      "title": "Panx Romana, Στράφι, Κροταλίας, Junior Mobsters",
+      "url": "https://www.rocking.gr/agenda/2027/2/6/27631",
+      "date": "2027-02-06",
+      "venue": "AN Club",
+      "price_info": "12€",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
       "title": "Glitter Grotesque: Let's Swing in New Orleans",
       "url": "https://www.rocking.gr/agenda/2027/2/7/27562",
       "date": "2027-02-07",
@@ -398,6 +452,15 @@
       "first_seen": "2026-10-25"
     },
     {
+      "title": "Grandson",
+      "url": "https://www.rocking.gr/agenda/2027/2/14/27633",
+      "date": "2027-02-14",
+      "venue": "Gagarin 205",
+      "price_info": "Από 26 €",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
+    },
+    {
       "title": "Hexvessel",
       "url": "https://www.rocking.gr/agenda/2027/2/19/27500",
       "date": "2027-02-19",
@@ -414,6 +477,15 @@
       "price_info": "Από 20 e",
       "source": "rocking.gr",
       "first_seen": "2026-12-02"
+    },
+    {
+      "title": "Παύλος Παυλίδης",
+      "url": "https://www.rocking.gr/agenda/2027/2/20/27629",
+      "date": "2027-02-20",
+      "venue": "Sunel Arena",
+      "price_info": "Από 18 e",
+      "source": "rocking.gr",
+      "first_seen": "2026-12-04"
     },
     {
       "title": "Glitter Grotesque: Let's Swing in New Orleans",
