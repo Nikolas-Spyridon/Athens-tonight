@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
-    {
-      "event_id": "15498",
-      "title": "«Η ΜΟΥΣΙΚΗ ΤΗΣ ΚΡΗΤΗΣ ΣΤΗΝ ΑΘΗΝΑ» — με τον Δημήτρη Σγουρό",
-      "url": "https://www.ticketservices.gr/event/i-mousiki-tis-kritis-stin-athina-me-ton-dimitri-sgouro-baumstrasse/?lang=el",
-      "dates": [
-        "2026-12-04"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-06"
-    },
     {
       "event_id": "15528",
       "title": "Σπύρος και Μάκης Καραβιώτης — «Τραγούδια Αγάπης στο φως των Χριστουγέννων»",
