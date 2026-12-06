@@ -1,80 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
-    {
-      "event_id": "15528",
-      "title": "Σπύρος και Μάκης Καραβιώτης — «Τραγούδια Αγάπης στο φως των Χριστουγέννων»",
-      "url": "https://www.ticketservices.gr/event/mmb-afoi-karavioti-tragoudia-agapis/?lang=el",
-      "dates": [
-        "2026-12-05"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-13"
-    },
-    {
-      "event_id": "15547",
-      "title": "5Χ5 στις 5/12 @ Baumstrasse",
-      "url": "https://www.ticketservices.gr/event/baumstrasse-5X5-5-12/?lang=el",
-      "dates": [
-        "2026-12-05"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "event_id": "15469",
-      "title": "Πάμε γι' άλλα... — Ματθίλδη Μαγγίρα & Παντελής Αμπαζής",
-      "url": "https://www.ticketservices.gr/event/gustav-pame-gia-alla/?lang=el",
-      "dates": [
-        "2026-12-05",
-        "2026-12-12"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-02"
-    },
-    {
-      "event_id": "15226",
-      "title": "Μέχρι Κάθε Αύριο",
-      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
-      "dates": [
-        "2026-12-05",
-        "2026-12-12",
-        "2026-12-19",
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ARROYO"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-19"
-    },
     {
       "event_id": "15559",
       "title": "Ρεσιτάλ Βιολοντσέλου — Μαρία Σκανδάλη",
@@ -246,6 +172,44 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-16"
+    },
+    {
+      "event_id": "15469",
+      "title": "Πάμε γι' άλλα... — Ματθίλδη Μαγγίρα & Παντελής Αμπαζής",
+      "url": "https://www.ticketservices.gr/event/gustav-pame-gia-alla/?lang=el",
+      "dates": [
+        "2026-12-12"
+      ],
+      "venues": [
+        "Gustav Athens"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "event_id": "15226",
+      "title": "Μέχρι Κάθε Αύριο",
+      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
+      "dates": [
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26",
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ARROYO"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-19"
     },
     {
       "event_id": "15063",
@@ -742,6 +706,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-27"
+    },
+    {
+      "event_id": "15638",
+      "title": "Tango & Beyond — Α journey for two pianos — Όλγα Βασιλειάδου - Ρένα Μπέκα",
+      "url": "https://www.ticketservices.gr/event/tango-and-beyond-a-journey-for-two-pianos/?lang=el",
+      "dates": [
+        "2027-01-20"
+      ],
+      "venues": [
+        "ΑΙΘΟΥΣΑ ΣΥΝΑΥΛΙΩΝ ΦΙΛΙΠΠΟΣ ΝΑΚΑΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-06"
     },
     {
       "event_id": "15618",
