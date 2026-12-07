@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
     {
       "event_id": "15559",
@@ -332,6 +332,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-08-29"
+    },
+    {
+      "event_id": "15651",
+      "title": "Strings Between Worlds #4",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-strings-between-worlds-4/?lang=el",
+      "dates": [
+        "2026-12-17"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-07"
     },
     {
       "event_id": "15599",
