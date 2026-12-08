@@ -1,62 +1,23 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
-      "title": "Οι Δακτυλογράφοι  του Murray Schisgal",
-      "url": "https://www.ticketservices.gr/event/oi-daktylografoi/?lang=el",
+      "title": "ΛΕΥΚΕΣ ΝΥΧΤΕΣ ΕΝΟΣ ΚΛΟΟΥΝ",
+      "url": "https://www.ticketservices.gr/event/theatro-mavili-lefkes-nixtes-enos-klooun/?lang=el",
       "dates": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-11",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-17",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-24",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31",
-        "2027-02-05",
-        "2027-02-06",
-        "2027-02-07"
-      ],
-      "venues": [
-        {
-          "name": "Θέατρο ΜΑΣ<br>(κάτω από το \"μαμά ψωμί\")",
-          "area": "",
-          "is_attica": null
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": null,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "«η ΦΙΛΟΝΙΚΙΑ» του Πιερ ντε Μαριβώ",
-      "url": "https://www.ticketservices.gr/event/i-filonikia-tou-pierre-de-marivaux/?lang=el",
-      "dates": [
-        "2026-12-07",
+        "2026-12-08",
         "2026-12-14",
-        "2027-01-04"
+        "2026-12-15",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-28",
+        "2026-12-29",
+        "2027-01-04",
+        "2027-01-05"
       ],
       "venues": [
         {
-          "name": "41 Street Cafe",
+          "name": "ΘΕΑΤΡΟ ΜΑΒΙΛΗ",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -69,7 +30,6 @@
       "title": "«stΕΛΛΑΣ travel»",
       "url": "https://www.ticketservices.gr/event/theatro-dromos-stellas-travel/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08"
       ],
       "venues": [
@@ -87,7 +47,6 @@
       "title": "ΜΙΑ ΚΑΝΟΝΙΚΗ ΜΕΡΑ  της Κατερίνας Γιαννάκου",
       "url": "https://www.ticketservices.gr/event/mia-kanoniki-mera/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-12",
         "2026-12-13",
@@ -122,10 +81,46 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "ΑΛΗΘΕΙΑ ΣΟΥ ΛΕΩ ΨΕΜΑΤΑ",
+      "url": "https://www.ticketservices.gr/event/alpha-theater-alitheia-sou-leo-psemata/?lang=el",
+      "dates": [
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23",
+        "2027-03-02",
+        "2027-03-09",
+        "2027-03-16",
+        "2027-03-23",
+        "2027-03-30",
+        "2027-04-06",
+        "2027-04-13",
+        "2027-04-20",
+        "2027-04-27"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΛΦΑ - ΛΗΝΑΙΟΣ-ΦΩΤΙΟΥ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "Ψέματα ή Αλήθεια",
       "url": "https://www.ticketservices.gr/event/nous-black-box-psemata-h-alitheia/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-14",
         "2026-12-15",
@@ -180,10 +175,7 @@
       "title": "ΑΙΑΣ  του Γιάννη Ρίτσου  ΜΟΝΟΣ",
       "url": "https://www.ticketservices.gr/event/theatro-vafeio-aias/?lang=el",
       "dates": [
-        "2026-12-07",
-        "2026-12-14",
-        "2026-12-21",
-        "2026-12-28"
+        "2026-12-14"
       ],
       "venues": [
         {
@@ -200,7 +192,6 @@
       "title": "ΑΘΑΝΑΣΙΑ",
       "url": "https://www.ticketservices.gr/event/athanasia-sychrono-theatro/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-14",
         "2026-12-15",
@@ -226,7 +217,6 @@
       "title": "ΣΑΠΦΩ",
       "url": "https://www.ticketservices.gr/event/theatro-vassilakou-sappho/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-14",
         "2026-12-15",
@@ -248,46 +238,17 @@
       "source": "ticketservices.gr"
     },
     {
-      "title": "ΛΕΥΚΕΣ ΝΥΧΤΕΣ ΕΝΟΣ ΚΛΟΟΥΝ",
-      "url": "https://www.ticketservices.gr/event/theatro-mavili-lefkes-nixtes-enos-klooun/?lang=el",
+      "title": "«Lacrimosa ή το Απέπρωτο»  2ος χρόνος",
+      "url": "https://www.ticketservices.gr/event/nous-kentriki-skini-lacrimosa-apeproto-2os-xronos/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
-        "2026-12-14",
         "2026-12-15",
-        "2026-12-21",
         "2026-12-22",
-        "2026-12-28",
-        "2026-12-29",
-        "2027-01-04",
-        "2027-01-05"
+        "2026-12-29"
       ],
       "venues": [
         {
-          "name": "ΘΕΑΤΡΟ ΜΑΒΙΛΗ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Ο Δίδυμος Μπελάς",
-      "url": "https://www.ticketservices.gr/event/theatro-alkmini-didymos-mpelas/?lang=el",
-      "dates": [
-        "2026-12-07",
-        "2026-12-14",
-        "2026-12-21",
-        "2026-12-28",
-        "2027-01-04",
-        "2027-01-11",
-        "2027-01-18"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΑΛΚΜΗΝΗ",
+          "name": "ΘΕΑΤΡΟ NOŪS",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -300,7 +261,6 @@
       "title": "«Χήνες»  (2ος χρόνος)",
       "url": "https://www.ticketservices.gr/event/plyfa-xines/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-16"
       ],
@@ -319,7 +279,6 @@
       "title": "Ο νόμος του Hooke",
       "url": "https://www.ticketservices.gr/event/skini-beckett-o-nomos-tou-hooke/?lang=el",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-14",
         "2026-12-15",
@@ -333,114 +292,6 @@
       "venues": [
         {
           "name": "ΣΚΗΝΗ ΜΠΕΚΕΤ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "«ΜΗΝ ΚΛΑΙΣ»",
-      "url": "https://www.ticketservices.gr/event/min-klais-theatro-eler/?lang=el",
-      "dates": [
-        "2026-12-07"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΕΛΕΡ - ΕΛΕΝΗ ΕΡΗΜΟΥ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "ΜΙΣΗ ΠΑΤΡΙΔΑ",
-      "url": "https://www.ticketservices.gr/event/mikros-kerameikos-misi-patrida/?lang=el",
-      "dates": [
-        "2026-12-07"
-      ],
-      "venues": [
-        {
-          "name": "Μικρός Κεραμεικός",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "«Σχέδιο Προμηθεύς»  του Γιώργου Αδαμαντιάδη",
-      "url": "https://www.ticketservices.gr/event/theatro-kallirrois-sxedio-promithevs/?lang=el",
-      "dates": [
-        "2026-12-07"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΚΑΛΛΙΡΡΟΗΣ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "ΑΛΗΘΕΙΑ ΣΟΥ ΛΕΩ ΨΕΜΑΤΑ",
-      "url": "https://www.ticketservices.gr/event/alpha-theater-alitheia-sou-leo-psemata/?lang=el",
-      "dates": [
-        "2026-12-08",
-        "2026-12-15",
-        "2026-12-22",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-01-12",
-        "2027-01-19",
-        "2027-01-26",
-        "2027-02-02",
-        "2027-02-09",
-        "2027-02-16",
-        "2027-02-23",
-        "2027-03-02",
-        "2027-03-09",
-        "2027-03-16",
-        "2027-03-23",
-        "2027-03-30",
-        "2027-04-06",
-        "2027-04-13",
-        "2027-04-20",
-        "2027-04-27"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΑΛΦΑ - ΛΗΝΑΙΟΣ-ΦΩΤΙΟΥ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "«Lacrimosa ή το Απέπρωτο»  2ος χρόνος",
-      "url": "https://www.ticketservices.gr/event/nous-kentriki-skini-lacrimosa-apeproto-2os-xronos/?lang=el",
-      "dates": [
-        "2026-12-08",
-        "2026-12-15",
-        "2026-12-22",
-        "2026-12-29"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ NOŪS",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -835,12 +686,39 @@
       "url": "https://www.ticketservices.gr/event/periodeia-2026-27-o-filos-mou-o-dostoyevsky/?lang=el",
       "dates": [
         "2026-12-09",
-        "2026-12-16",
-        "2026-12-23"
+        "2026-12-16"
       ],
       "venues": [
         {
           "name": "ΘΕΑΤΡΟ ΣΗΜΕΙΟ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Ισμήνη του Γιάννη Ρίτσου",
+      "url": "https://www.ticketservices.gr/event/ismini-tou-gianni-ritsou/?lang=el",
+      "dates": [
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23",
+        "2026-12-30",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-03",
+        "2027-02-10",
+        "2027-02-17",
+        "2027-02-24"
+      ],
+      "venues": [
+        {
+          "name": "Θεατρική Λύση - Δρόμοι Τέχνης",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -874,34 +752,6 @@
       "venues": [
         {
           "name": "ΕΘΝΙΚΟ ΘΕΑΤΡΟ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Ισμήνη του Γιάννη Ρίτσου",
-      "url": "https://www.ticketservices.gr/event/ismini-tou-gianni-ritsou/?lang=el",
-      "dates": [
-        "2026-12-09",
-        "2026-12-16",
-        "2026-12-23",
-        "2026-12-30",
-        "2027-01-06",
-        "2027-01-13",
-        "2027-01-20",
-        "2027-01-27",
-        "2027-02-03",
-        "2027-02-10",
-        "2027-02-17",
-        "2027-02-24"
-      ],
-      "venues": [
-        {
-          "name": "Θεατρική Λύση - Δρόμοι Τέχνης",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -1070,7 +920,7 @@
       "source": "ticketservices.gr"
     },
     {
-      "title": "«BETRAYAL / ΠΡΟΔΟΣΙΑ»  του Χάρολντ Πίντερ 3ος χρόνος",
+      "title": "«BETRAYAL / ΠΡΟΔΟΣΙΑ» του Χάρολντ Πίντερ 3ος χρόνος",
       "url": "https://www.ticketservices.gr/event/prodosia-harold-pinter-theatro-paramythias/?lang=el",
       "dates": [
         "2026-12-10",
@@ -1643,6 +1493,50 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "Οι Δακτυλογράφοι  του Murray Schisgal",
+      "url": "https://www.ticketservices.gr/event/oi-daktylografoi/?lang=el",
+      "dates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31",
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07"
+      ],
+      "venues": [
+        {
+          "name": "Θέατρο ΜΑΣ<br>(κάτω από το \"μαμά ψωμί\")",
+          "area": "",
+          "is_attica": null
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": null,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "ΠΡΙΓΚΙΠΙSSΕS",
       "url": "https://www.ticketservices.gr/event/mikros-kerameikos-prigkipisses/?lang=el",
       "dates": [
@@ -1672,7 +1566,6 @@
         "2026-12-12",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-25",
         "2026-12-26",
         "2027-01-01",
         "2027-01-02",
@@ -2350,6 +2243,46 @@
       "venues": [
         {
           "name": "ΘΕΑΤΡΟ ΤΖΕΝΗ ΚΑΡΕΖΗ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "«η ΦΙΛΟΝΙΚΙΑ» του Πιερ ντε Μαριβώ",
+      "url": "https://www.ticketservices.gr/event/i-filonikia-tou-pierre-de-marivaux/?lang=el",
+      "dates": [
+        "2026-12-14",
+        "2027-01-04"
+      ],
+      "venues": [
+        {
+          "name": "41 Street Cafe",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Ο Δίδυμος Μπελάς",
+      "url": "https://www.ticketservices.gr/event/theatro-alkmini-didymos-mpelas/?lang=el",
+      "dates": [
+        "2026-12-14",
+        "2026-12-21",
+        "2026-12-28",
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΛΚΜΗΝΗ",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -3172,6 +3105,28 @@
       ],
       "dates_venues_paired": true,
       "any_attica_venue": null,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "ΛΥΣΙΣΤΡΑΤΕΣ 7A",
+      "url": "https://www.ticketservices.gr/event/lysistrates-7a/?lang=el",
+      "dates": [
+        "2027-02-08",
+        "2027-02-09",
+        "2027-02-10",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17"
+      ],
+      "venues": [
+        {
+          "name": "ΠΛΥΦΑ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
       "source": "ticketservices.gr"
     },
     {
