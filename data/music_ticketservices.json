@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
-    {
-      "event_id": "15559",
-      "title": "Ρεσιτάλ Βιολοντσέλου — Μαρία Σκανδάλη",
-      "url": "https://www.ticketservices.gr/event/nakas-2026-violincello-recital-maria-skandali/?lang=el",
-      "dates": [
-        "2026-12-07"
-      ],
-      "venues": [
-        "ΑΙΘΟΥΣΑ ΣΥΝΑΥΛΙΩΝ ΦΙΛΙΠΠΟΣ ΝΑΚΑΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-18"
-    },
     {
       "event_id": "15571",
       "title": "ΤΟ ΠΑΡΤΥ",
@@ -776,6 +759,23 @@
       "first_seen": "2026-11-11"
     },
     {
+      "event_id": "15660",
+      "title": "Γιώργος Ψυχογιός Ρεσιτάλ Πιάνου — «H Tέχνη της Λεπτομέρειας...»",
+      "url": "https://www.ticketservices.gr/event/mmb-giorgos-psychogios-i-texni-tis-leptomereias/?lang=el",
+      "dates": [
+        "2027-01-31"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
       "event_id": "15053",
       "title": "«Από λιμάνι σε λιμάνι...»",
       "url": "https://www.ticketservices.gr/event/apo-limani-se-limani-theatro-mets/?lang=el",
@@ -866,6 +866,74 @@
       "first_seen": "2026-10-30"
     },
     {
+      "event_id": "15642",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 01</div><div class='gtitle gtitle4'>FENNESZ & LILLEVAN, LEGOWELT</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day01/?lang=el",
+      "dates": [
+        "2027-02-17"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15643",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 02</div><div class='gtitle gtitle4'>ALVA NOTO</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day02/?lang=el",
+      "dates": [
+        "2027-02-18"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15644",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 03</div><div class='gtitle gtitle4'>DANIEL BLUMBERG, FEEO</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day03/?lang=el",
+      "dates": [
+        "2027-02-19"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15645",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 04</div><div class='gtitle gtitle4'>CLARK, ECHONOMIST & ALEXANDROS MIARIS</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day04/?lang=el",
+      "dates": [
+        "2027-02-20"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
       "event_id": "15602",
       "title": "ΔΑΥΙΔ ΝΑΧΜΙΑΣ — Αφιέρωμα στη ΣΤΕΛΛΑ ΓΚΡΕΚΑ",
       "url": "https://www.ticketservices.gr/event/parnassos-david-nachmias-stella-greca/?lang=el",
@@ -881,6 +949,91 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-27"
+    },
+    {
+      "event_id": "15646",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 05</div><div class='gtitle gtitle4'>KANGDING RAY & OLIVER LAXE, CINNA PEYGHAMI</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day05/?lang=el",
+      "dates": [
+        "2027-02-21"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15647",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 06</div><div class='gtitle gtitle4'>ERGON ENSEMBLE plays APHEX TWIN</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day06/?lang=el",
+      "dates": [
+        "2027-02-24"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15648",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 07</div><div class='gtitle gtitle4'>MARY LATTIMORE & JULIANNA BARWICK</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day07/?lang=el",
+      "dates": [
+        "2027-02-25"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15649",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 08</div><div class='gtitle gtitle4'>K. BHTA, FUTURE DRAFT</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day08/?lang=el",
+      "dates": [
+        "2027-02-26"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15650",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 09</div><div class='gtitle gtitle4'>BUDINO, BOYS' SHORTS, FACTORY FLOOR</div>",
+      "url": "https://www.ticketservices.gr/event/gno-other-days-day09/?lang=el",
+      "dates": [
+        "2027-02-27"
+      ],
+      "venues": [
+        "ΕΘΝΙΚΗ ΛΥΡΙΚΗ ΣΚΗΝΗ - ΚΠΙΣΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-08"
     },
     {
       "event_id": "14220",
