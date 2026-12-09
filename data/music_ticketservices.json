@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "event_id": "15571",
@@ -708,6 +708,25 @@
       "first_seen": "2026-11-27"
     },
     {
+      "event_id": "15662",
+      "title": "32 Σονάτες του Μπετόβεν σε 88 Πλήκτρα Πιάνου",
+      "url": "https://www.ticketservices.gr/event/mmb-32-sonates-tou-Beethoven-se-88-pliktra-pianou/?lang=el",
+      "dates": [
+        "2027-01-18",
+        "2027-02-22",
+        "2027-03-22"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-09"
+    },
+    {
       "event_id": "15638",
       "title": "Tango & Beyond — Α journey for two pianos — Όλγα Βασιλειάδου - Ρένα Μπέκα",
       "url": "https://www.ticketservices.gr/event/tango-and-beyond-a-journey-for-two-pianos/?lang=el",
@@ -1055,6 +1074,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-08-29"
+    },
+    {
+      "event_id": "15661",
+      "title": "Δημήτρης Ζαρρέας «Αυγή, το Φιλί»",
+      "url": "https://www.ticketservices.gr/event/augi-to-fili-polemiko-mouseio/?lang=el",
+      "dates": [
+        "2027-03-20"
+      ],
+      "venues": [
+        "ΠΟΛΕΜΙΚΟ ΜΟΥΣΕΙΟ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-09"
     },
     {
       "event_id": "15520",
