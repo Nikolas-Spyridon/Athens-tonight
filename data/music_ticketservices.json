@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
-    {
-      "event_id": "15340",
-      "title": "«Θάλασσα ΜΟΥΣΙΚΗΣ»",
-      "url": "https://www.ticketservices.gr/event/thalassa-mousikis/?lang=el",
-      "dates": [
-        "2026-12-11"
-      ],
-      "venues": [
-        "Θέατρο Δαΐς, Εκπαιδευτήρια Δούκα"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-10"
-    },
-    {
-      "event_id": "15563",
-      "title": "Μουσικοί Διάλογοι — ένα ταξίδι στο πέρασμα του χρόνου",
-      "url": "https://www.ticketservices.gr/event/mousikoi-dialogoi-ena-taksidi-sto-perasma-tou-xronou/?lang=el",
-      "dates": [
-        "2026-12-11"
-      ],
-      "venues": [
-        "Κέντρο Πολιτισμού Κτήριο «Κωστής Παλαμάς» (ΕΚΠΑ)"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "event_id": "15507",
-      "title": "Ρόδο του Ανέμου — Live",
-      "url": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
-      "dates": [
-        "2026-12-11",
-        "2026-12-18"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-09"
-    },
     {
       "event_id": "15529",
       "title": "Pepper Jingle Ball Party",
@@ -280,6 +228,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-06"
+    },
+    {
+      "event_id": "15507",
+      "title": "Ρόδο του Ανέμου — Live",
+      "url": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
+      "dates": [
+        "2026-12-18"
+      ],
+      "venues": [
+        "Gustav Athens"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-11-09"
     },
     {
       "event_id": "15352",
