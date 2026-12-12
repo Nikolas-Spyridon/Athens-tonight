@@ -1,61 +1,6 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
-    {
-      "event_id": "15529",
-      "title": "Pepper Jingle Ball Party",
-      "url": "https://www.ticketservices.gr/event/pepper-jingle-ball/?lang=el",
-      "dates": [
-        "2026-12-12"
-      ],
-      "venues": [
-        "ΩΔΕΙΟ ΑΘΗΝΩΝ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "event_id": "15469",
-      "title": "Πάμε γι' άλλα... — Ματθίλδη Μαγγίρα & Παντελής Αμπαζής",
-      "url": "https://www.ticketservices.gr/event/gustav-pame-gia-alla/?lang=el",
-      "dates": [
-        "2026-12-12"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-02"
-    },
-    {
-      "event_id": "15226",
-      "title": "Μέχρι Κάθε Αύριο",
-      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
-      "dates": [
-        "2026-12-12",
-        "2026-12-19",
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ARROYO"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-19"
-    },
     {
       "event_id": "15063",
       "title": "ΔΑΥΙΔ ΝΑΧΜΙΑΣ — Ελληνική ΟΠΕΡΕΤΑ — Τα κωμικά τραγούδια",
@@ -313,6 +258,26 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-21"
+    },
+    {
+      "event_id": "15226",
+      "title": "Μέχρι Κάθε Αύριο",
+      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
+      "dates": [
+        "2026-12-19",
+        "2026-12-26",
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ARROYO"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-19"
     },
     {
       "event_id": "15567",
