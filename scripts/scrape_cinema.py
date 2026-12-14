@@ -54,6 +54,25 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+# curl_cffi, not plain `requests`, for every athinorama.gr fetch below.
+# Why: on 14/12/2026 athinorama started returning 403 Forbidden on every
+# single request from the GitHub Actions runner, even with a full,
+# realistic browser header set (Accept/Accept-Language/Referer/etc.) and
+# a persistent session carrying cookies — 3 attempts in a row, all 403.
+# That rules out a soft rate-limit (a real wait-and-retry would have
+# cleared at least one of the 3). What's left is a bot-fingerprint check
+# that isn't reading headers at all: Cloudflare-class anti-bot products
+# fingerprint the TLS handshake itself (the "JA3" fingerprint), and
+# Python's plain `requests`/urllib3 has a TLS fingerprint that doesn't
+# match any real browser, no matter what headers are set on top of it.
+# curl_cffi is a `requests`-compatible HTTP client built specifically to
+# impersonate a real browser's TLS fingerprint (via curl-impersonate),
+# which is the actual fix for this class of block. It's a normal pip
+# package (added to requirements.txt) — no API key, no paid proxy.
+# OMDb calls further down intentionally keep using plain `requests`;
+# omdbapi.com has never 403'd and there's no reason to change it.
+from curl_cffi import requests as cffi_requests
+
 BASE = "https://www.athinorama.gr"
 LISTING_URL = f"{BASE}/cinema/guide"
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "cinema.json"
@@ -94,28 +113,25 @@ IMDB_ID_RE = re.compile(r"(tt\d+)")
 
 # Reuse one connection (and any cookies athinorama sets on the first
 # response) across every request in a run, like a real browser session
-# does, rather than a fresh anonymous connection per page.
-_session = requests.Session()
+# does, rather than a fresh anonymous connection per page. `impersonate`
+# makes curl_cffi present Chrome 124's actual TLS fingerprint, not just
+# its header set — see the import comment above for why that matters.
+_session = cffi_requests.Session(impersonate="chrome124")
 _session.headers.update(HEADERS)
 
 
-def get_soup(url: str, _is_retry: bool = False) -> BeautifulSoup:
+def get_soup(url: str) -> BeautifulSoup:
     """Fetch `url` and parse it, retrying a couple of times on a 403/429
     before giving up.
 
-    athinorama started returning occasional 403 Forbidden responses
-    (first seen 14/12/2026) on requests that otherwise look like a
-    normal page load. Two different things can cause that, and only one
-    of them is fixable here:
-      - A transient/soft bot-check or rate-limit (most likely, since the
-        exact same request had been working daily for months) — a short
-        wait and retry clears it.
-      - A hard block on GitHub Actions' IP range itself — retrying from
-        the same runner will just hit the same block every time. If
-        every retry below also 403s, that's the signal this is what's
-        happening, and the fix would have to be something other than
-        headers/retries (e.g. running the scraper somewhere with a
-        non-datacenter IP) — see the module docstring.
+    Uses curl_cffi (see import comment above) so the request's TLS
+    fingerprint, not just its headers, looks like a real Chrome. The
+    retry-with-backoff is kept as a second line of defence in case
+    athinorama's block is (also, or instead) a soft rate-limit rather
+    than purely fingerprint-based — if it's neither of those and every
+    attempt still 403s, that points to a straight IP-range block on the
+    GitHub Actions runner itself, which would need a different fix
+    (running the scraper from a non-datacenter IP).
     """
     for attempt in range(3):
         resp = _session.get(url, timeout=20)
