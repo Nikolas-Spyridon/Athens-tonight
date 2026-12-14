@@ -59,11 +59,30 @@ LISTING_URL = f"{BASE}/cinema/guide"
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "cinema.json"
 
 HEADERS = {
-    # A normal browser user-agent avoids some basic bot-blocking.
+    # A fuller, more "real browser" header set than just User-Agent.
+    # athinorama started returning 403 Forbidden on the plain
+    # User-Agent-only request (seen first on 14/12/2026, on a run that
+    # had been working daily for months) — almost certainly a basic bot
+    # check looking at more than just the UA string (Accept/Accept-
+    # Language/etc. are usually present on a real browser request and
+    # absent on a bare `requests.get`). Matching a normal Chrome request
+    # more closely, plus the retry logic in get_soup() below, is the fix;
+    # if athinorama is instead blocking the GitHub Actions IP range
+    # outright, this alone won't help and get_soup()'s retries will all
+    # fail with the same 403 — see get_soup()'s docstring.
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
         "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-    )
+    ),
+    "Accept": (
+        "text/html,application/xhtml+xml,application/xml;q=0.9,"
+        "image/avif,image/webp,*/*;q=0.8"
+    ),
+    "Accept-Language": "el-GR,el;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Referer": "https://www.athinorama.gr/",
+    "Connection": "keep-alive",
+    "Upgrade-Insecure-Requests": "1",
 }
 
 # OMDb (omdbapi.com) rating lookup — see module docstring for why we use
@@ -73,8 +92,45 @@ OMDB_API_KEY = os.environ.get("OMDB_API_KEY", "")
 IMDB_ID_RE = re.compile(r"(tt\d+)")
 
 
-def get_soup(url: str) -> BeautifulSoup:
-    resp = requests.get(url, headers=HEADERS, timeout=20)
+# Reuse one connection (and any cookies athinorama sets on the first
+# response) across every request in a run, like a real browser session
+# does, rather than a fresh anonymous connection per page.
+_session = requests.Session()
+_session.headers.update(HEADERS)
+
+
+def get_soup(url: str, _is_retry: bool = False) -> BeautifulSoup:
+    """Fetch `url` and parse it, retrying a couple of times on a 403/429
+    before giving up.
+
+    athinorama started returning occasional 403 Forbidden responses
+    (first seen 14/12/2026) on requests that otherwise look like a
+    normal page load. Two different things can cause that, and only one
+    of them is fixable here:
+      - A transient/soft bot-check or rate-limit (most likely, since the
+        exact same request had been working daily for months) — a short
+        wait and retry clears it.
+      - A hard block on GitHub Actions' IP range itself — retrying from
+        the same runner will just hit the same block every time. If
+        every retry below also 403s, that's the signal this is what's
+        happening, and the fix would have to be something other than
+        headers/retries (e.g. running the scraper somewhere with a
+        non-datacenter IP) — see the module docstring.
+    """
+    for attempt in range(3):
+        resp = _session.get(url, timeout=20)
+        if resp.status_code in (403, 429) and attempt < 2:
+            wait = 5 * (attempt + 1)
+            print(
+                f"    got HTTP {resp.status_code} fetching {url} "
+                f"(attempt {attempt + 1}/3) — waiting {wait}s and retrying..."
+            )
+            time.sleep(wait)
+            continue
+        resp.raise_for_status()
+        return BeautifulSoup(resp.text, "html.parser")
+    # Unreachable in practice (the loop either returns or raises above
+    # on the final attempt), but keeps type-checkers happy.
     resp.raise_for_status()
     return BeautifulSoup(resp.text, "html.parser")
 
