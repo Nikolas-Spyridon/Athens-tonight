@@ -1,108 +1,6 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "events": [
-    {
-      "event_id": "15063",
-      "title": "ΔΑΥΙΔ ΝΑΧΜΙΑΣ — Ελληνική ΟΠΕΡΕΤΑ — Τα κωμικά τραγούδια",
-      "url": "https://www.ticketservices.gr/event/parnassos-david-nachmias-elliniki-opereta/?lang=el",
-      "dates": [
-        "2026-12-13"
-      ],
-      "venues": [
-        "Φιλολογικός Σύλλογος «Παρνασσός»"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-08-29"
-    },
-    {
-      "event_id": "15549",
-      "title": "VOX FEMINAE — «'Οταν τα Χριστούγεννα αρχίζουν να φωτίζουν»",
-      "url": "https://www.ticketservices.gr/event/mmb-vox-feminae/?lang=el",
-      "dates": [
-        "2026-12-13"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "event_id": "15430",
-      "title": "Cosmos | Ute Lemper: The Best Of",
-      "url": "https://www.ticketservices.gr/event/cosmos-ute-lemper-the-best-of/?lang=el",
-      "dates": [
-        "2026-12-14"
-      ],
-      "venues": [
-        "ΚΕΝΤΡΟ ΠΟΛΙΤΙΣΜΟΥ ΙΔΡΥΜΑ ΣΤΑΥΡΟΣ ΝΙΑΡΧΟΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-02"
-    },
-    {
-      "event_id": "15435",
-      "title": "Φωνητικό Σύνολο En-Chor — «Κάτι σαν γιορτή...»",
-      "url": "https://www.ticketservices.gr/event/mmb-en-chor-kati-san-giorti/?lang=el",
-      "dates": [
-        "2026-12-14"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-24"
-    },
-    {
-      "event_id": "15426",
-      "title": "Μουσικοί Περίπατοι | Ο Μαγικός Αυλός αφηγείται...",
-      "url": "https://www.ticketservices.gr/event/koa-o-magikos-avlos/?lang=el",
-      "dates": [
-        "2026-12-14"
-      ],
-      "venues": [
-        "Φιλολογικός Σύλλογος «Παρνασσός»"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-27"
-    },
-    {
-      "event_id": "15560",
-      "title": "Ρεσιτάλ πιάνου — Σόλων Ραπτάκης",
-      "url": "https://www.ticketservices.gr/event/nakas-2026-piano-recital-solon-raptakis/?lang=el",
-      "dates": [
-        "2026-12-14"
-      ],
-      "venues": [
-        "ΑΙΘΟΥΣΑ ΣΥΝΑΥΛΙΩΝ ΦΙΛΙΠΠΟΣ ΝΑΚΑΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-18"
-    },
     {
       "event_id": "15054",
       "title": "Πάνος Βλάχος acoustic live",
@@ -567,6 +465,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-27"
+    },
+    {
+      "event_id": "15673",
+      "title": "Απόστολος Ρίζος Trio",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-apostolos-rizos-trio/?lang=el",
+      "dates": [
+        "2027-01-15"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-15"
     },
     {
       "event_id": "15662",
