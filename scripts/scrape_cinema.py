@@ -54,24 +54,6 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-# curl_cffi, not plain `requests`, for every athinorama.gr fetch below.
-# Why: on 14/12/2026 athinorama started returning 403 Forbidden on every
-# single request from the GitHub Actions runner, even with a full,
-# realistic browser header set (Accept/Accept-Language/Referer/etc.) and
-# a persistent session carrying cookies — 3 attempts in a row, all 403.
-# That rules out a soft rate-limit (a real wait-and-retry would have
-# cleared at least one of the 3). What's left is a bot-fingerprint check
-# that isn't reading headers at all: Cloudflare-class anti-bot products
-# fingerprint the TLS handshake itself (the "JA3" fingerprint), and
-# Python's plain `requests`/urllib3 has a TLS fingerprint that doesn't
-# match any real browser, no matter what headers are set on top of it.
-# curl_cffi is a `requests`-compatible HTTP client built specifically to
-# impersonate a real browser's TLS fingerprint (via curl-impersonate),
-# which is the actual fix for this class of block. It's a normal pip
-# package (added to requirements.txt) — no API key, no paid proxy.
-# OMDb calls further down intentionally keep using plain `requests`;
-# omdbapi.com has never 403'd and there's no reason to change it.
-from curl_cffi import requests as cffi_requests
 
 BASE = "https://www.athinorama.gr"
 LISTING_URL = f"{BASE}/cinema/guide"
@@ -111,44 +93,78 @@ OMDB_API_KEY = os.environ.get("OMDB_API_KEY", "")
 IMDB_ID_RE = re.compile(r"(tt\d+)")
 
 
-# Reuse one connection (and any cookies athinorama sets on the first
-# response) across every request in a run, like a real browser session
-# does, rather than a fresh anonymous connection per page. `impersonate`
-# makes curl_cffi present Chrome 124's actual TLS fingerprint, not just
-# its header set — see the import comment above for why that matters.
-_session = cffi_requests.Session(impersonate="chrome124")
+# ---------------------------------------------------------------------
+# HOW WE REACH athinorama.gr (changed 15/12/2026)
+#
+# From 14/12/2026 athinorama.gr answers 403 Forbidden to every request
+# from GitHub Actions — full browser headers, cookies, retries and even
+# browser TLS impersonation (curl_cffi) all still got 403, and Claude's
+# own fetch tool from a different cloud network got blocked too. That
+# points to an IP-reputation WAF rule against datacenter traffic, which
+# nothing in the request itself can fix. So when SCRAPERAPI_KEY is set
+# (a GitHub Actions secret), every athinorama request is sent through
+# ScraperAPI (scraperapi.com), which fetches the page from its own proxy
+# pool and returns the HTML.
+#
+# CREDIT BUDGET: ScraperAPI's free plan is 1,000 credits/month. A normal
+# request costs 1 credit, a `premium=true` (residential IP) request
+# costs more (check their docs — roughly 10). One full run = 1 listing
+# page + one page per movie (~90), so the workflow runs ONCE A WEEK
+# (Thursdays, when the programme changes), not daily. To avoid paying
+# premium prices unless needed, the first request tries the cheap
+# standard mode; if that fails, it retries once in premium mode and
+# stays in premium for the rest of the run.
+#
+# Without SCRAPERAPI_KEY the scraper fetches directly (works from a home
+# connection / if the block is ever lifted).
+# ---------------------------------------------------------------------
+SCRAPERAPI_KEY = os.environ.get("SCRAPERAPI_KEY", "")
+SCRAPERAPI_URL = "https://api.scraperapi.com/"
+_use_premium = os.environ.get("SCRAPERAPI_PREMIUM", "") == "1"
+
+_session = requests.Session()
 _session.headers.update(HEADERS)
 
 
-def get_soup(url: str) -> BeautifulSoup:
-    """Fetch `url` and parse it, retrying a couple of times on a 403/429
-    before giving up.
+def _fetch_once(url: str) -> requests.Response:
+    if not SCRAPERAPI_KEY:
+        return _session.get(url, timeout=20)
+    params = {"api_key": SCRAPERAPI_KEY, "url": url}
+    if _use_premium:
+        params["premium"] = "true"
+    # ScraperAPI recommends a 60s timeout — it retries internally.
+    return requests.get(SCRAPERAPI_URL, params=params, timeout=70)
 
-    Uses curl_cffi (see import comment above) so the request's TLS
-    fingerprint, not just its headers, looks like a real Chrome. The
-    retry-with-backoff is kept as a second line of defence in case
-    athinorama's block is (also, or instead) a soft rate-limit rather
-    than purely fingerprint-based — if it's neither of those and every
-    attempt still 403s, that points to a straight IP-range block on the
-    GitHub Actions runner itself, which would need a different fix
-    (running the scraper from a non-datacenter IP).
-    """
+
+def get_soup(url: str) -> BeautifulSoup:
+    """Fetch `url` (directly, or via ScraperAPI if SCRAPERAPI_KEY is set)
+    and parse it. Retries transient failures; escalates standard ->
+    premium ScraperAPI mode once if the cheap mode gets blocked."""
+    global _use_premium
+    last = None
     for attempt in range(3):
-        resp = _session.get(url, timeout=20)
-        if resp.status_code in (403, 429) and attempt < 2:
-            wait = 5 * (attempt + 1)
-            print(
-                f"    got HTTP {resp.status_code} fetching {url} "
-                f"(attempt {attempt + 1}/3) — waiting {wait}s and retrying..."
+        last = _fetch_once(url)
+        if last.status_code == 200:
+            return BeautifulSoup(last.text, "html.parser")
+        if last.status_code == 401:
+            raise RuntimeError("ScraperAPI rejected the key (401) — check the SCRAPERAPI_KEY secret.")
+        if last.status_code == 403 and SCRAPERAPI_KEY:
+            raise RuntimeError(
+                "ScraperAPI answered 403 — usually out of monthly credits "
+                "or this mode isn't allowed on the plan."
             )
-            time.sleep(wait)
+        # Blocked/failed fetch (403 direct, 500 = ScraperAPI couldn't get
+        # the page, 429 = too many concurrent requests).
+        if SCRAPERAPI_KEY and not _use_premium and last.status_code == 500:
+            print("    standard proxy mode failed — switching to premium for the rest of this run")
+            _use_premium = True
             continue
-        resp.raise_for_status()
-        return BeautifulSoup(resp.text, "html.parser")
-    # Unreachable in practice (the loop either returns or raises above
-    # on the final attempt), but keeps type-checkers happy.
-    resp.raise_for_status()
-    return BeautifulSoup(resp.text, "html.parser")
+        if attempt < 2:
+            wait = 5 * (attempt + 1)
+            print(f"    HTTP {last.status_code} for {url} (attempt {attempt + 1}/3) — retrying in {wait}s...")
+            time.sleep(wait)
+    last.raise_for_status()
+    return BeautifulSoup(last.text, "html.parser")
 
 
 def get_current_movies() -> list[dict]:
@@ -549,12 +565,18 @@ def main():
     print(f"  {new_count} movie(s) not seen in the previous run (will be flagged ΝΕΟ this cycle)")
 
     results = []
+    failed_pages = 0
     for m in movies:
         print(f"  Scraping {m['title']}...")
         try:
             movie_info, screenings = parse_showtimes_for_movie(m["url"])
         except Exception as e:
+            failed_pages += 1
             print(f"    FAILED: {e}")
+            if failed_pages >= 5 and failed_pages > len(movies) * 0.2:
+                print("ERROR: too many movie pages failing (blocked, or out of proxy credits). "
+                      "Not overwriting data/cinema.json.")
+                raise SystemExit(1)
             movie_info, screenings = {"original_title": "", "description": "", "athinorama_rating": None, "imdb_url": "", "year": None}, []
 
         imdb_url = movie_info["imdb_url"]
@@ -584,7 +606,7 @@ def main():
             "first_seen": previous_first_seen.get(m["url"], today_iso),
             "screenings": screenings,
         })
-        time.sleep(1.5)  # be polite — don't hammer the site
+        time.sleep(1.5 if not SCRAPERAPI_KEY else 0.3)  # polite delay; the proxy paces itself
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(
