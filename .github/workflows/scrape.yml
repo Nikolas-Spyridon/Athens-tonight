@@ -2,10 +2,12 @@ name: Scrape cinema listings
 
 on:
   schedule:
-    # Runs once a day at 06:00 UTC (09:00 Athens time in summer).
-    # Cinema programmes only change on Thursdays, but running daily is
-    # harmless and catches any mid-week corrections athinorama makes.
-    - cron: "0 6 * * *"
+    # Runs once a week, Thursday 08:00 UTC (the programme changes on
+    # Thursdays). Weekly, not daily, because every run now goes through
+    # a paid-per-request proxy (ScraperAPI, 1,000 free credits/month) and
+    # one run uses ~90 requests. Trigger manually from the Actions tab
+    # for mid-week refreshes.
+    - cron: "0 8 * * 4"
   workflow_dispatch: {}   # lets you trigger it manually from the Actions tab too
 
 permissions:
@@ -33,6 +35,7 @@ jobs:
       - name: Run cinema scraper
         env:
           OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          SCRAPERAPI_KEY: ${{ secrets.SCRAPERAPI_KEY }}
         run: python scripts/scrape_cinema.py
 
       - name: Commit updated data
