@@ -123,11 +123,13 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
+        "2026-12-29",
         "2026-12-30",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-06",
+        "2027-01-07",
         "2027-01-08",
         "2027-01-09",
         "2027-01-10",
@@ -850,10 +852,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-08",
@@ -2217,6 +2217,26 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "ΑΝΑΖΗΤΩΝΤΑΣ ΤΗ ΜΑΓΕΙΑ",
+      "url": "https://www.ticketservices.gr/event/kipseli-anazitontas-ti-mageia/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "venues": [
+        {
+          "name": "STUDIO ΚΥΨΕΛΗΣ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "Η ανθρώπινη μαλ@κία που με εξουθενώνει",
       "url": "https://www.ticketservices.gr/event/i-anthropini-malakia-pou-me-eksouthenonei/?lang=el",
       "dates": [
@@ -2717,6 +2737,36 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "ΑΓΝΗ ΤΟΥ ΘΕΟΥ του John Pielmeier",
+      "url": "https://www.ticketservices.gr/event/alkmini-agni-tou-theou/?lang=el",
+      "dates": [
+        "2027-01-18",
+        "2027-01-25",
+        "2027-02-01",
+        "2027-02-08",
+        "2027-02-15",
+        "2027-02-22",
+        "2027-03-01",
+        "2027-03-08",
+        "2027-03-15",
+        "2027-03-22",
+        "2027-03-29",
+        "2027-04-05",
+        "2027-04-12",
+        "2027-04-19"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΛΚΜΗΝΗ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "ΤΟ ΦΙΝΙΣΤΡΙΝΙ",
       "url": "https://www.ticketservices.gr/event/mikros-kerameikos-to-finistrini/?lang=el",
       "dates": [
@@ -2795,6 +2845,29 @@
       "venues": [
         {
           "name": "ΕΘΝΙΚΟ ΘΕΑΤΡΟ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "ΚΑΣΣΥ του Ανδρέα Φλουράκη",
+      "url": "https://www.ticketservices.gr/event/kassy-plyfa/?lang=el",
+      "dates": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-02-03",
+        "2027-02-04",
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-17"
+      ],
+      "venues": [
+        {
+          "name": "ΠΛΥΦΑ",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -3417,6 +3490,30 @@
       ],
       "dates_venues_paired": true,
       "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Η ΔΙΑΘΗΚΗ",
+      "url": "https://www.ticketservices.gr/event/i-diathiki-theatro-apothiki/?lang=el",
+      "dates": [
+        "2027-05-10",
+        "2027-05-11",
+        "2027-05-17",
+        "2027-05-18",
+        "2027-05-24",
+        "2027-05-25",
+        "2027-05-31",
+        "2027-06-01"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΠΟΘΗΚΗ",
+          "area": "",
+          "is_attica": null
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": null,
       "source": "ticketservices.gr"
     }
   ]
