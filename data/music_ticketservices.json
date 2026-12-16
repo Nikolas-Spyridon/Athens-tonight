@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
-    {
-      "event_id": "15054",
-      "title": "Πάνος Βλάχος acoustic live",
-      "url": "https://www.ticketservices.gr/event/panos-vlaxos-acoustic-live-theatro-mets/?lang=el",
-      "dates": [
-        "2026-12-15",
-        "2026-12-22",
-        "2026-12-29",
-        "2027-01-05"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ΜΕΤΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-08-29"
-    },
     {
       "event_id": "15651",
       "title": "Strings Between Worlds #4",
@@ -244,6 +224,25 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-14"
+    },
+    {
+      "event_id": "15054",
+      "title": "Πάνος Βλάχος acoustic live",
+      "url": "https://www.ticketservices.gr/event/panos-vlaxos-acoustic-live-theatro-mets/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-29",
+        "2027-01-05"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ΜΕΤΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-08-29"
     },
     {
       "event_id": "15356",
