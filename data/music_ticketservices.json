@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "event_id": "15651",
@@ -534,6 +534,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-03"
+    },
+    {
+      "event_id": "15691",
+      "title": "BOSSIKAN — ERGO LIVE IN ATHENS",
+      "url": "https://www.ticketservices.gr/event/gagarin-205-bossikan-ergo-live-in-athens/?lang=el",
+      "dates": [
+        "2027-01-23"
+      ],
+      "venues": [
+        "Gagarin 205 Live Music Space"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-17"
     },
     {
       "event_id": "15508",
