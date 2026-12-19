@@ -1,74 +1,6 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
-    {
-      "event_id": "15599",
-      "title": "Τα ΝΟΜΟ&#8230;τέλια στο Μέγαρο Μουσικής — «Το ρεμπέτικο δεν χρειάζεται υπεράσπιση»",
-      "url": "https://www.ticketservices.gr/event/mmb-to-rebetiko-den-xreiazetai-yperaspisi/?lang=el",
-      "dates": [
-        "2026-12-18"
-      ],
-      "venues": [
-        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "event_id": "15485",
-      "title": "AGGELINA",
-      "url": "https://www.ticketservices.gr/event/aggelina-klakaz/?lang=el",
-      "dates": [
-        "2026-12-18"
-      ],
-      "venues": [
-        "ΚΛΑΚΑΖ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "event_id": "15507",
-      "title": "Ρόδο του Ανέμου — Live",
-      "url": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
-      "dates": [
-        "2026-12-18"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-09"
-    },
-    {
-      "event_id": "15352",
-      "title": "Fonoptikon Live",
-      "url": "https://www.ticketservices.gr/event/fonoptikon-live/?lang=el",
-      "dates": [
-        "2026-12-18"
-      ],
-      "venues": [
-        "ΙΛΙΟΝ PLUS"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-12"
-    },
     {
       "event_id": "15383",
       "title": "«CHRISTMAS GALA 2026» — Σπύρος & Μάκης Καραβιώτης",
@@ -479,6 +411,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-15"
+    },
+    {
+      "event_id": "15700",
+      "title": "«Αθήνα μου, καλή χρονιά!»",
+      "url": "https://www.ticketservices.gr/event/mmb-afoi-karavioti-athina-mou-kali-xronia-2027/?lang=el",
+      "dates": [
+        "2027-01-16"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-19"
     },
     {
       "event_id": "15662",
