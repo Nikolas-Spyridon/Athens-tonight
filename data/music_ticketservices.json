@@ -1,77 +1,6 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
-    {
-      "event_id": "15383",
-      "title": "«CHRISTMAS GALA 2026» — Σπύρος & Μάκης Καραβιώτης",
-      "url": "https://www.ticketservices.gr/event/electra-palace-christmas-gala-2026/?lang=el",
-      "dates": [
-        "2026-12-19"
-      ],
-      "venues": [
-        "ELECTRA PALACE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-10-15"
-    },
-    {
-      "event_id": "15629",
-      "title": "Men in Exile",
-      "url": "https://www.ticketservices.gr/event/baumstrasse-men-in-exile/?lang=el",
-      "dates": [
-        "2026-12-19"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "event_id": "15572",
-      "title": "Γιώργος Πολυχρονιάδης & Λάκης Τζορντανέλλι — «Τα καλύτερά μας χρόνια»",
-      "url": "https://www.ticketservices.gr/event/ta-kalytera-mas-xronia/?lang=el",
-      "dates": [
-        "2026-12-19"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "event_id": "15226",
-      "title": "Μέχρι Κάθε Αύριο",
-      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
-      "dates": [
-        "2026-12-19",
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ARROYO"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-19"
-    },
     {
       "event_id": "15567",
       "title": "Χριστουγεννιάτικη συναυλία «Νιώσε το Θαύμα!»",
@@ -259,6 +188,25 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-04"
+    },
+    {
+      "event_id": "15226",
+      "title": "Μέχρι Κάθε Αύριο",
+      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
+      "dates": [
+        "2026-12-26",
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ARROYO"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-19"
     },
     {
       "event_id": "15631",
@@ -744,7 +692,7 @@
     },
     {
       "event_id": "15647",
-      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 06</div><div class='gtitle gtitle4'>ERGON ENSEMBLE plays APHEX TWIN</div>",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 06</div><div class='gtitle gtitle4'>ERGON ENSEMBLE plays APHEX TWIN & GNO SOUND DEPT. presents From the Roots to th",
       "url": "https://www.ticketservices.gr/event/gno-other-days-day06/?lang=el",
       "dates": [
         "2027-02-24"
