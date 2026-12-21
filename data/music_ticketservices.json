@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
-    {
-      "event_id": "15567",
-      "title": "Χριστουγεννιάτικη συναυλία «Νιώσε το Θαύμα!»",
-      "url": "https://www.ticketservices.gr/event/parnassos-niose-to-thavma/?lang=el",
-      "dates": [
-        "2026-12-20"
-      ],
-      "venues": [
-        "Φιλολογικός Σύλλογος «Παρνασσός»"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "event_id": "15250",
-      "title": "«Ανάμεσα σε Χαλάσματα»",
-      "url": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
-      "dates": [
-        "2026-12-20"
-      ],
-      "venues": [
-        "BAUMSTRASSE"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-22"
-    },
     {
       "event_id": "15431",
       "title": "Cosmos | El Sistema Greece: HOLLY JOLLY 80s",
@@ -327,6 +293,23 @@
       "first_seen": "2026-08-29"
     },
     {
+      "event_id": "15705",
+      "title": "Acoustic live Ερασμία Μαρκίδη",
+      "url": "https://www.ticketservices.gr/event/acoustic-live-erasmia-markidi/?lang=el",
+      "dates": [
+        "2027-01-08"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-21"
+    },
+    {
       "event_id": "15601",
       "title": "6th in Re — Γιώργος Τοσικιάν - Ρεσιτάλ Κιθάρας",
       "url": "https://www.ticketservices.gr/event/nakas-2027-guitar-recital-giorgos-tosikian/?lang=el",
@@ -480,6 +463,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-11"
+    },
+    {
+      "event_id": "15707",
+      "title": "ΟΤΑΝ Ο ΠΑΛΑΜΑΣ ΣΥΝΑΝΤΗΣΕ ΤΟΝ ΚΑΛΟΜΟΙΡΗ",
+      "url": "https://www.ticketservices.gr/event/mmb-otan-o-palamas-synantise-ton-kalomoiri/?lang=el",
+      "dates": [
+        "2027-01-27"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-21"
     },
     {
       "event_id": "15660",
@@ -689,6 +689,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15708",
+      "title": "SORROWFUL ANGELS — A Night of Dark Metal",
+      "url": "https://www.ticketservices.gr/event/kyttaro-sorrowful-angels-a-night-of-dark-metal/?lang=el",
+      "dates": [
+        "2027-02-21"
+      ],
+      "venues": [
+        "ΚΥΤΤΑΡΟ LIVE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-21"
     },
     {
       "event_id": "15647",
