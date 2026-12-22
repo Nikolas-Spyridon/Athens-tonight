@@ -1,11 +1,45 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
+    {
+      "title": "ΑΛΗΘΕΙΑ ΣΟΥ ΛΕΩ ΨΕΜΑΤΑ",
+      "url": "https://www.ticketservices.gr/event/alpha-theater-alitheia-sou-leo-psemata/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23",
+        "2027-03-02",
+        "2027-03-09",
+        "2027-03-16",
+        "2027-03-23",
+        "2027-03-30",
+        "2027-04-06",
+        "2027-04-13",
+        "2027-04-20",
+        "2027-04-27"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΛΦΑ - ΛΗΝΑΙΟΣ-ΦΩΤΙΟΥ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
     {
       "title": "ΛΕΥΚΕΣ ΝΥΧΤΕΣ ΕΝΟΣ ΚΛΟΟΥΝ",
       "url": "https://www.ticketservices.gr/event/theatro-mavili-lefkes-nixtes-enos-klooun/?lang=el",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-28",
         "2026-12-29",
@@ -27,7 +61,6 @@
       "title": "ΜΙΑ ΚΑΝΟΝΙΚΗ ΜΕΡΑ  της Κατερίνας Γιαννάκου",
       "url": "https://www.ticketservices.gr/event/mia-kanoniki-mera/?lang=el",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-24",
         "2026-12-25",
@@ -69,7 +102,6 @@
       "title": "Ψέματα ή Αλήθεια",
       "url": "https://www.ticketservices.gr/event/nous-black-box-psemata-h-alitheia/?lang=el",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-28",
         "2026-12-29",
@@ -116,7 +148,6 @@
       "title": "ΑΘΑΝΑΣΙΑ",
       "url": "https://www.ticketservices.gr/event/athanasia-sychrono-theatro/?lang=el",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-28",
         "2026-12-29",
@@ -138,7 +169,6 @@
       "title": "ΣΑΠΦΩ",
       "url": "https://www.ticketservices.gr/event/theatro-vassilakou-sappho/?lang=el",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-28",
         "2027-01-04",
@@ -149,144 +179,6 @@
       "venues": [
         {
           "name": "ΘΕΑΤΡΟ ΚΑΤΕΡΙΝΑ ΒΑΣΙΛΑΚΟΥ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Ο Δίδυμος Μπελάς",
-      "url": "https://www.ticketservices.gr/event/theatro-alkmini-didymos-mpelas/?lang=el",
-      "dates": [
-        "2026-12-21",
-        "2026-12-28",
-        "2027-01-04",
-        "2027-01-11",
-        "2027-01-18"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΑΛΚΜΗΝΗ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Ο νόμος του Hooke",
-      "url": "https://www.ticketservices.gr/event/skini-beckett-o-nomos-tou-hooke/?lang=el",
-      "dates": [
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-28",
-        "2026-12-29",
-        "2027-01-04",
-        "2027-01-05"
-      ],
-      "venues": [
-        {
-          "name": "ΣΚΗΝΗ ΜΠΕΚΕΤ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "ΥΠΟΘΕΣΗ ΛΟΥΡΣΙΝ",
-      "url": "https://www.ticketservices.gr/event/ypothesi-loursin/?lang=el",
-      "dates": [
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2027-01-04",
-        "2027-01-05",
-        "2027-01-10",
-        "2027-01-11",
-        "2027-01-12",
-        "2027-01-17",
-        "2027-01-18",
-        "2027-01-25"
-      ],
-      "venues": [
-        {
-          "name": "Μικρός Κεραμεικός",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Ιοκάστη του Γιάννη Κοντραφούρη",
-      "url": "https://www.ticketservices.gr/event/iokasti-theatro-arroyo/?lang=el",
-      "dates": [
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-28",
-        "2026-12-29",
-        "2027-01-04",
-        "2027-01-05",
-        "2027-01-11",
-        "2027-01-12",
-        "2027-01-18",
-        "2027-01-19",
-        "2027-01-25",
-        "2027-01-26",
-        "2027-02-01",
-        "2027-02-02",
-        "2027-02-03"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ARROYO",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "ΑΛΗΘΕΙΑ ΣΟΥ ΛΕΩ ΨΕΜΑΤΑ",
-      "url": "https://www.ticketservices.gr/event/alpha-theater-alitheia-sou-leo-psemata/?lang=el",
-      "dates": [
-        "2026-12-22",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-01-12",
-        "2027-01-19",
-        "2027-01-26",
-        "2027-02-02",
-        "2027-02-09",
-        "2027-02-16",
-        "2027-02-23",
-        "2027-03-02",
-        "2027-03-09",
-        "2027-03-16",
-        "2027-03-23",
-        "2027-03-30",
-        "2027-04-06",
-        "2027-04-13",
-        "2027-04-20",
-        "2027-04-27"
-      ],
-      "venues": [
-        {
-          "name": "ΘΕΑΤΡΟ ΑΛΦΑ - ΛΗΝΑΙΟΣ-ΦΩΤΙΟΥ",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -322,6 +214,27 @@
       "venues": [
         {
           "name": "Red Jasper Cabaret Theatre",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Ο νόμος του Hooke",
+      "url": "https://www.ticketservices.gr/event/skini-beckett-o-nomos-tou-hooke/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-28",
+        "2026-12-29",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "venues": [
+        {
+          "name": "ΣΚΗΝΗ ΜΠΕΚΕΤ",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -396,6 +309,34 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "ΥΠΟΘΕΣΗ ΛΟΥΡΣΙΝ",
+      "url": "https://www.ticketservices.gr/event/ypothesi-loursin/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-25"
+      ],
+      "venues": [
+        {
+          "name": "Μικρός Κεραμεικός",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "«ΦΑΕ!»",
       "url": "https://www.ticketservices.gr/event/theatro-apo-koinou-fae/?lang=el",
       "dates": [
@@ -411,6 +352,36 @@
       "venues": [
         {
           "name": "ΘΕΑΤΡΟ «ΑΠΟ ΚΟΙΝΟΥ»",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Ιοκάστη του Γιάννη Κοντραφούρη",
+      "url": "https://www.ticketservices.gr/event/iokasti-theatro-arroyo/?lang=el",
+      "dates": [
+        "2026-12-22",
+        "2026-12-28",
+        "2026-12-29",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-02-01",
+        "2027-02-02",
+        "2027-02-03"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ARROYO",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -987,28 +958,6 @@
       "venues": [
         {
           "name": "ΣΥΓΧΡΟΝΟ ΘΕΑΤΡΟ",
-          "area": "ΑΘΗΝΑ",
-          "is_attica": true
-        }
-      ],
-      "dates_venues_paired": true,
-      "any_attica_venue": true,
-      "source": "ticketservices.gr"
-    },
-    {
-      "title": "Η ΓΕΝΝΗΣΗ ΕΝΟΣ ΦΑΣΙΣΤΑ  Η ΑΠΟΛΟΓΙΑ ΤΟΥ ΘΕΟΦΙΛΟΥ ΤΣΑΦΟΥ",
-      "url": "https://www.ticketservices.gr/event/mikros-kerameikos-i-gennisi-enos-fasista/?lang=el",
-      "dates": [
-        "2026-12-23",
-        "2026-12-30",
-        "2027-01-06",
-        "2027-01-13",
-        "2027-01-20",
-        "2027-01-27"
-      ],
-      "venues": [
-        {
-          "name": "Μικρός Κεραμεικός",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
@@ -1628,7 +1577,12 @@
         "2027-01-03",
         "2027-01-08",
         "2027-01-09",
-        "2027-01-10"
+        "2027-01-10",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
       ],
       "venues": [
         {
@@ -2128,6 +2082,26 @@
       "source": "ticketservices.gr"
     },
     {
+      "title": "Ο Δίδυμος Μπελάς",
+      "url": "https://www.ticketservices.gr/event/theatro-alkmini-didymos-mpelas/?lang=el",
+      "dates": [
+        "2026-12-28",
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "venues": [
+        {
+          "name": "ΘΕΑΤΡΟ ΑΛΚΜΗΝΗ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
       "title": "ΠΟΥΣΤΑΡΑ",
       "url": "https://www.ticketservices.gr/event/plyfa-poustara/?lang=el",
       "dates": [
@@ -2165,6 +2139,27 @@
       "venues": [
         {
           "name": "ΚΑΜΙΡΟΣ",
+          "area": "ΑΘΗΝΑ",
+          "is_attica": true
+        }
+      ],
+      "dates_venues_paired": true,
+      "any_attica_venue": true,
+      "source": "ticketservices.gr"
+    },
+    {
+      "title": "Η ΓΕΝΝΗΣΗ ΕΝΟΣ ΦΑΣΙΣΤΑ  Η ΑΠΟΛΟΓΙΑ ΤΟΥ ΘΕΟΦΙΛΟΥ ΤΣΑΦΟΥ",
+      "url": "https://www.ticketservices.gr/event/mikros-kerameikos-i-gennisi-enos-fasista/?lang=el",
+      "dates": [
+        "2026-12-30",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27"
+      ],
+      "venues": [
+        {
+          "name": "Μικρός Κεραμεικός",
           "area": "ΑΘΗΝΑ",
           "is_attica": true
         }
