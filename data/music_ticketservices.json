@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
-    {
-      "event_id": "15431",
-      "title": "Cosmos | El Sistema Greece: HOLLY JOLLY 80s",
-      "url": "https://www.ticketservices.gr/event/cosmos-el-sistema-greece-holly-jolly-80s/?lang=el",
-      "dates": [
-        "2026-12-21"
-      ],
-      "venues": [
-        "ΚΕΝΤΡΟ ΠΟΛΙΤΙΣΜΟΥ ΙΔΡΥΜΑ ΣΤΑΥΡΟΣ ΝΙΑΡΧΟΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-02"
-    },
-    {
-      "event_id": "15537",
-      "title": "Meleagris Art Festival — The Most Wonderful Time of the Year — Χριστουγεννιάτικο Γκαλά με την Τζίνα Φωτεινοπούλου",
-      "url": "https://www.ticketservices.gr/event/meleagris-the-most-wonderful-time-of-the-year/?lang=el",
-      "dates": [
-        "2026-12-21"
-      ],
-      "venues": [
-        "Αγρόκτημα Μελεαγρίς, Σπάτα"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-14"
-    },
     {
       "event_id": "15699",
       "title": "ΟΤΑΝ Η ΦΩΝΗ ΓΙΝΕΤΑΙ ΨΥΧΗ ΚΑΙ ΛΑΜΨΗ — Πανηγυρική Μουσική Βραδιά Τιμής — στην Λυδία Αγγελοπούλου",
@@ -308,6 +274,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-21"
+    },
+    {
+      "event_id": "15711",
+      "title": "Strings Between Worlds",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-strings-between-worlds-5/?lang=el",
+      "dates": [
+        "2027-01-09"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-22"
     },
     {
       "event_id": "15601",
@@ -774,6 +757,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-08"
+    },
+    {
+      "event_id": "15713",
+      "title": "GLENN MILLER ORCHESTRA — «Swinging Forever»",
+      "url": "https://www.ticketservices.gr/event/glenn-miller-orchestra-swinging-forever/?lang=el",
+      "dates": [
+        "2027-02-27"
+      ],
+      "venues": [
+        "ΩΔΕΙΟ ΑΘΗΝΩΝ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-22"
     },
     {
       "event_id": "14220",
