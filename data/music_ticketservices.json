@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
-    {
-      "event_id": "15699",
-      "title": "ΟΤΑΝ Η ΦΩΝΗ ΓΙΝΕΤΑΙ ΨΥΧΗ ΚΑΙ ΛΑΜΨΗ — Πανηγυρική Μουσική Βραδιά Τιμής — στην Λυδία Αγγελοπούλου",
-      "url": "https://www.ticketservices.gr/event/otan-i-foni-ginetai-psyxi-kai-lampsi/?lang=el",
-      "dates": [
-        "2026-12-22"
-      ],
-      "venues": [
-        "ΠΟΛΛΑΠΛΟΙ ΧΩΡΟΙ"
-      ],
-      "area_ids": [],
-      "region_status": "unconfirmed",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-12-18"
-    },
-    {
-      "event_id": "15054",
-      "title": "Πάνος Βλάχος acoustic live",
-      "url": "https://www.ticketservices.gr/event/panos-vlaxos-acoustic-live-theatro-mets/?lang=el",
-      "dates": [
-        "2026-12-22",
-        "2027-01-04",
-        "2027-01-05"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ΜΕΤΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-08-29"
-    },
     {
       "event_id": "15356",
       "title": "ΑΠΟΣΤΟΛΗΣ ΜΠΑΡΜΠΑΓΙΑΝΝΗΣ — Τσολιάς εν δε Τσόλια Μπαντ — «Μπουρδόλοτζι»",
@@ -239,6 +205,24 @@
       "first_seen": "2026-11-19"
     },
     {
+      "event_id": "15054",
+      "title": "Πάνος Βλάχος acoustic live",
+      "url": "https://www.ticketservices.gr/event/panos-vlaxos-acoustic-live-theatro-mets/?lang=el",
+      "dates": [
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ΜΕΤΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-08-29"
+    },
+    {
       "event_id": "15052",
       "title": "Χρήστος Αδαμόπουλος — «ΠΡΙΒΕ»",
       "url": "https://www.ticketservices.gr/event/xristos-adamopoulos-prive-theatro-mets/?lang=el",
@@ -380,6 +364,23 @@
       "first_seen": "2026-12-06"
     },
     {
+      "event_id": "15718",
+      "title": "Σήμα Βουνού",
+      "url": "https://www.ticketservices.gr/event/baumstrasse-sima-vounou/?lang=el",
+      "dates": [
+        "2027-01-22"
+      ],
+      "venues": [
+        "BAUMSTRASSE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-23"
+    },
+    {
       "event_id": "15698",
       "title": "K.BHTA",
       "url": "https://www.ticketservices.gr/event/klakaz-k-vita/?lang=el",
@@ -395,6 +396,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-18"
+    },
+    {
+      "event_id": "15716",
+      "title": "«Στα λιμάνια της προσμονής» — Βαγγέλης Τρίγκας - Καίτη Κουλλιά",
+      "url": "https://www.ticketservices.gr/event/mmb-sta-limania-tis-prosmonis/?lang=el",
+      "dates": [
+        "2027-01-23"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-23"
     },
     {
       "event_id": "15618",
@@ -446,6 +464,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-11"
+    },
+    {
+      "event_id": "15715",
+      "title": "Στην εποχή του Μπετόβεν",
+      "url": "https://www.ticketservices.gr/event/nakas-2027-stin-epoxi-tou-beethoven/?lang=el",
+      "dates": [
+        "2027-01-25"
+      ],
+      "venues": [
+        "ΑΙΘΟΥΣΑ ΣΥΝΑΥΛΙΩΝ ΦΙΛΙΠΠΟΣ ΝΑΚΑΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-23"
     },
     {
       "event_id": "15707",
@@ -692,7 +727,7 @@
     },
     {
       "event_id": "15647",
-      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 06</div><div class='gtitle gtitle4'>ERGON ENSEMBLE plays APHEX TWIN & GNO SOUND DEPT. presents From the Roots to th",
+      "title": "<div class='gtitle gtitle1'>OTHER DAYS</div><div class='gtitle gtitle2'>Ημέρες Ηλεκτρονικής Μουσικής</div><div class='gtitle gtitle3'>ΗΜΕΡΑ 06</div><div class='gtitle gtitle4'>ERGON ENSEMBLE & GNO SOUND DEPT. </div>",
       "url": "https://www.ticketservices.gr/event/gno-other-days-day06/?lang=el",
       "dates": [
         "2027-02-24"
@@ -829,6 +864,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-11-13"
+    },
+    {
+      "event_id": "15710",
+      "title": "Night Of The Necrodead — MORBID (Sweden)+CANCER (U.K. / Spain) — +RU&#207;M (Norway / Portugal / France)",
+      "url": "https://www.ticketservices.gr/event/kyttaro-night-of-the-necrodead-morbid-cancer-ruim-2027/?lang=el",
+      "dates": [
+        "2027-04-11"
+      ],
+      "venues": [
+        "ΚΥΤΤΑΡΟ LIVE"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-23"
     },
     {
       "event_id": "15551",
