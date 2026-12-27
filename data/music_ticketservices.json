@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
-    {
-      "event_id": "15630",
-      "title": "Σταύρος Σιόλας & Νίκος Ψημίτης",
-      "url": "https://www.ticketservices.gr/event/stavros-siolas-nikos-psimitis-gustav/?lang=el",
-      "dates": [
-        "2026-12-26"
-      ],
-      "venues": [
-        "Gustav Athens"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "event_id": "15226",
-      "title": "Μέχρι Κάθε Αύριο",
-      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
-      "dates": [
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09"
-      ],
-      "venues": [
-        "ΘΕΑΤΡΟ ARROYO"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-09-19"
-    },
     {
       "event_id": "15631",
       "title": "ΠΑΥΛΟΣ ΚΑΡΠΟΔΙΝΗΣ — Τραγούδια που μας ενώνουν",
@@ -151,6 +115,24 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-08-29"
+    },
+    {
+      "event_id": "15226",
+      "title": "Μέχρι Κάθε Αύριο",
+      "url": "https://www.ticketservices.gr/event/mexri-kathe-avrio-arroyo/?lang=el",
+      "dates": [
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "venues": [
+        "ΘΕΑΤΡΟ ARROYO"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-09-19"
     },
     {
       "event_id": "15054",
@@ -850,7 +832,7 @@
     {
       "event_id": "15566",
       "title": "Crimson Glory & Omen — Live in Athens",
-      "url": "https://www.ticketservices.gr/event/crimson-glory-kyttaro/?lang=el",
+      "url": "https://www.ticketservices.gr/event/crimson-glory-athens/?lang=el",
       "dates": [
         "2027-05-13"
       ],
