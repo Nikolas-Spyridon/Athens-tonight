@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
-    {
-      "event_id": "15432",
-      "title": "Cosmos: Πρωτοχρονιάτικο γκαλά με άρωμα Βιέννης",
-      "url": "https://www.ticketservices.gr/event/cosmos-prwtoxroniatiko-gala-me-aroma-viennis/?lang=el",
-      "dates": [
-        "2026-12-28"
-      ],
-      "venues": [
-        "ΚΕΝΤΡΟ ΠΟΛΙΤΙΣΜΟΥ ΙΔΡΥΜΑ ΣΤΑΥΡΟΣ ΝΙΑΡΧΟΣ"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-02"
-    },
     {
       "event_id": "15492",
       "title": "MECHANIMAL — new album 15 live presentation + hits + guests",
@@ -226,6 +209,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-12-09"
+    },
+    {
+      "event_id": "15729",
+      "title": "Μιχάλης Ραζής — «Τα Λαϊκά...ΚΛΑΣΣΙΚΑ!»",
+      "url": "https://www.ticketservices.gr/event/mmb-mixalis-razis-ta-laika-klassika/?lang=el",
+      "dates": [
+        "2027-01-19"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-29"
     },
     {
       "event_id": "15638",
