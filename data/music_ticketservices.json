@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
-    {
-      "event_id": "15492",
-      "title": "MECHANIMAL — new album 15 live presentation + hits + guests",
-      "url": "https://www.ticketservices.gr/event/ilion-mechanimal/?lang=el",
-      "dates": [
-        "2026-12-29"
-      ],
-      "venues": [
-        "ΙΛΙΟΝ PLUS"
-      ],
-      "area_ids": [
-        1
-      ],
-      "region_status": "attica",
-      "source": "ticketservices.gr",
-      "first_seen": "2026-11-05"
-    },
     {
       "event_id": "15562",
       "title": "Gold & Silver — Πρωτοχρονιάτικη Συναυλία της Φιλαρμονικής Λουτρακίου",
@@ -416,6 +399,23 @@
       "region_status": "attica",
       "source": "ticketservices.gr",
       "first_seen": "2026-08-29"
+    },
+    {
+      "event_id": "15726",
+      "title": "Στους Λαβύρινθους της καρδιάς",
+      "url": "https://www.ticketservices.gr/event/mmb-stous-lavirinthous-tis-kardias/?lang=el",
+      "dates": [
+        "2027-02-04"
+      ],
+      "venues": [
+        "ΜΟΥΣΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΣΤΟ ΜΕΓΑΡΟ ΜΟΥΣΙΚΗΣ"
+      ],
+      "area_ids": [
+        1
+      ],
+      "region_status": "attica",
+      "source": "ticketservices.gr",
+      "first_seen": "2026-12-30"
     },
     {
       "event_id": "15312",
