@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "title": "ΜΑΡΤΥΡΑΣ ΚΑΤΗΓΟΡΙΑΣ - ΤΕΛΕΥΤΑΙΑ ΕΞΟΔΟΣ ΡΙΤΑ ΧΕΙΓΟΥΟΡΘ",
       "url": "https://www.more.com/gr-el/tickets/theater/martyras-rita/",
-      "start": "2027-01-01T21:00",
+      "start": "2027-01-02T18:00",
       "end": "2027-02-28T21:00",
       "genres": [
         "courtthriller",
@@ -43,20 +43,6 @@
         {
           "date": null,
           "venue": "",
-          "locality": "Αμπελόκηποι",
-          "region": "ΑΤΤΙΚΗ",
-          "street": ""
-        },
-        {
-          "date": null,
-          "venue": "",
-          "locality": "Κολωνάκι",
-          "region": "ΑΤΤΙΚΗ",
-          "street": ""
-        },
-        {
-          "date": null,
-          "venue": "",
           "locality": "Κολωνάκι",
           "region": "ΑΤΤΙΚΗ",
           "street": ""
@@ -422,6 +408,20 @@
           "date": null,
           "venue": "",
           "locality": "Κολωνάκι",
+          "region": "ΑΤΤΙΚΗ",
+          "street": ""
+        },
+        {
+          "date": null,
+          "venue": "",
+          "locality": "Κολωνάκι",
+          "region": "ΑΤΤΙΚΗ",
+          "street": ""
+        },
+        {
+          "date": null,
+          "venue": "",
+          "locality": "Αμπελόκηποι",
           "region": "ΑΤΤΙΚΗ",
           "street": ""
         },
